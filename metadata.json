@@ -1,0 +1,6 @@
+{
+  "name": "Professional Plumbing Services",
+  "description": "A premium, high-converting website for a professional plumbing service business featuring responsive design, interactive booking, and modern animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
